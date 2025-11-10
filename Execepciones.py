@@ -1,1 +1,1 @@
-Execepciones
+print("Hola Mundo!")
