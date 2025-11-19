@@ -1,17 +1,22 @@
 #Clase Usuario
-class Usurio:
-    def mostrar_nombre(in_nombre):
+class Usuario:
+    # Funcion que muestra nombre
+    def mostrar_nombre(self, in_nombre):
         out_nombre = in_nombre
         return out_nombre
-    def mostrar_app(in_app):
+    # Funcion que muestra el apellido paterno
+    def mostrar_app(self, in_app):
+        """ Almacena variables de entrada hacia la salida """
         out_app = in_app
         return out_app
-    def mostrar_edad(in_edad):
+    # Funcion que muestra edad 
+    def mostrar_edad(self, in_edad):
         out_edad = in_edad
-        return = out_edad
+        return out_edad
     
     Carlos = Usuario()
-    Antonio = Usurio()
+    Antonio = Usuario()
+    
 
-print(Carlos.mostrar_nombre(in_nombre="Carlos"))
-print(Antonio.mostrar_nombre(in_nombre="Antonio"))
+print(Carlos.mostrar_nombre(in_nombre = "Carlos"))
+print(Antonio.mostrar_nombre(in_nombre = "Antonio"))
